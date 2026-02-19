@@ -4,6 +4,8 @@ project:
   
 website:
   title: "edld652-final-cs"
+  site-url: https://cs9613.github.io/edld652-final-cs/
+  description: "EDLD 652 Final Project"
   navbar:
     right:
       - about.qmd
