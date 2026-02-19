@@ -1,0 +1,13 @@
+---
+title: "Test"
+description: "lab7"
+author: "Chen Su"
+date: "2026-02-18"
+categories: [R]
+image: "thumbnail.jpg" 
+draft: false 
+---
+
+## Introduction
+
+This post explores...

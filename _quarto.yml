@@ -1,0 +1,21 @@
+project:
+  type: website
+  output-dir: docs
+  
+website:
+  title: "edld652-final-cs"
+  navbar:
+    right:
+      - about.qmd
+      - icon: github
+        href: https://github.com/cs9613
+      - icon: rss
+        href: index.xml
+format:
+  html:
+    theme: vapor
+    css: styles.css
+    toc: true
+
+editor: visual
+
